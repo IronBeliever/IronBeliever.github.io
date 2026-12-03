@@ -90,6 +90,18 @@ Introduced in the _YSSNLP 2024 Tutorial_;
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='images/MsASR.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Omnilingual-MsASR: Benchmarking Multimodal, Multilingual, Long-Form Multi-Speaker ASR of Omni Large Language Models](https://arxiv.org/pdf/2610.29455)
+
+**Yuan Ge**, Pei Zhang, Xize Cheng, Lingzhou Mu, Mingyang Wang, Jin Xu, Baosong Yang, Shengxiang Gao, Jingbo Zhu, Zhengtao Yu, Tong Xiao
+
+[**Project**](https://github.com/QwenLM/Omnilingua-Bench/tree/main/Omnilingua-MSpeaker)
+- *Multi-speaker ASR* is one of the foundational capabilities in audio-visual understanding. This benchmark aims to evaluate the multi-speaker speech recognition capabilities of frontier omni-modal LLMs on long context audios/videos. We found that frontier models currently underperform compared to specialized speech recognition models, and we highlight that current omni-modal models still face challenges in **timestamp prediction**, **speaker recognition**, and **cross-modal utilization**.
+</div>
+</div>
+
 - **ACL 2026**, [Bypassing Neural Evaluations for Fast Audio Editing via Adaptive Trajectory Extrapolation](https://aclanthology.org/2026.findings-acl.820.pdf) \\ Xiaoqian Liu, Zhengkun Ge, Jianjin Wang, Haoran Zhang, **Yuan Ge**, Kaiyan Chang, Chen Xu, Tong Xiao, Zhengtao Yu, Linfeng Zhang, JingBo Zhu
 - **ICASSP 2026**, [MTP-S2UT: Enhancing Speech-to-Speech Translation Quality with Multi-token Prediction](https://arxiv.org/pdf/2510.10003?) \\ Jianjin Wang, Runsong Zhao, Xiaoqian Liu, **Yuan Ge**, Ziqiang Xu, Tong Xiao, Shengxiang Gao, Zhengtao Yu, Jingbo Zhu
 - **ICASSP 2026**, [StyleBench: Evaluating Speech Language Models on Conversational Speaking Style Control](https://arxiv.org/pdf/2603.07599) \\ Haishu Zhao, Aokai Hao, **Yuan Ge**, Zhenqiang Hong, Tong Xiao, Jingbo Zhu
