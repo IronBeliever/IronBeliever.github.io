@@ -130,5 +130,5 @@ Work done during a internship at Qwen team
 - *2018.09 - 2022.06*, Undergraduate, Northeastern University. 
 
 # 💻 Internships
-- *2026.06 until now*, Research Intern, _Alibaba Qwen team_(Hangzhou, China).
-- *2023.08 - 2024.08*, Research Intern & LLM Application Engineer, _Huawei_(Beijing, China).
+- *2026.06 until now*, Research Intern, _Alibaba Qwen team_ (Hangzhou, China).
+- *2023.08 - 2024.08*, Research Intern & LLM Application Engineer, _Huawei_ (Beijing, China).
