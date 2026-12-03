@@ -119,7 +119,7 @@ Work done during a internship at Qwen team
 # 🎖 Honors and Awards
 - *2026.07* 🏆 ["On the Emotion Understanding of Synthesized Speech"](https://aclanthology.org/2026.acl-long.372.pdf) was honored with **SAC Highlight Award** @ [ACL 2026](https://2026.aclweb.org).
 
-  <img src="/images/SAC%20highlight.png" alt="SAC Highlight Award" style="display: block; width: 100%; max-width: 450px; height: auto; margin: 12px auto;">
+<img src="/images/SAC%20highlight.png" alt="SAC Highlight Award" style="display: block; width: 100%; max-width: 550px; height: auto; margin: 12px auto; box-shadow: 3px 3px 6px #888;">
 
 - *2024.10* Huawei Smart Base Scholarship(华为智能基座奖学金).
 - *2022.06* Selected for the “Northeastern University–Huawei Digital and Networking Elite Class”(东北大学—华为数通菁英班) at the School of Future Technologies(未来技术学院). 
