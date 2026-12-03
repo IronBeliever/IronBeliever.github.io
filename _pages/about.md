@@ -98,6 +98,7 @@ Introduced in the _YSSNLP 2024 Tutorial_;
 **Yuan Ge**, Pei Zhang, Xize Cheng, Lingzhou Mu, Mingyang Wang, Jin Xu, Baosong Yang, Shengxiang Gao, Jingbo Zhu, Zhengtao Yu, Tong Xiao
 
 [**Project**](https://github.com/QwenLM/Omnilingua-Bench/tree/main/Omnilingua-MSpeaker)
+- Work done during a internship at Qwen team
 - *Multi-speaker ASR* is one of the foundational capabilities in audio-visual understanding. This benchmark aims to evaluate the multi-speaker speech recognition capabilities of frontier omni-modal LLMs on long context audios/videos. We found that frontier models currently underperform compared to specialized speech recognition models, and we highlight that current omni-modal models still face challenges in **timestamp prediction**, **speaker recognition**, and **cross-modal utilization**.
 </div>
 </div>
